@@ -1,4 +1,3 @@
-# Getting started
 1. Ants can be gathered from ant hills, found across the Minecraft world. Break one with an ant extractor and some ants will drop (their species will depend on the ant hill destroyed).
 2. Repeat step 1 until you have a sizable number of drones and queens, then dump them into a breeding chamber and watch them become sweet, sweet larvae. 
 3. Put the larvae into a solarium and watch them in the hope that they become some useful worker ants. 
